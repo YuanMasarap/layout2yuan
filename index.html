@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout 2 - ni yuan masarap</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #dddddd;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      display: grid;
+      width: 80%;
+      height: 80%;
+      gap: 10px;
+      background: #ebebeb;
+       border: 3px solid #333;
+    border-radius: 12px;
+    padding: 18px;
+      grid-template-columns: 1fr 1fr 220px;
+      grid-template-rows: 80px 1fr 60px;
+      grid-template-areas: 
+      
+        "header header sidebar"
+        "left   middle sidebar"
+        "footer footer footer";
+    }
+
+    .box { border-radius: 8px; }
+    .header  { grid-area: header;  background: #ffd5d9; }
+    .left    { grid-area: left;    background: #ffb3bb; }
+    .middle  { grid-area: middle;  background: #ffa3ad; }
+    .sidebar { grid-area: sidebar; background: #ff9da8; }
+    .footer  { grid-area: footer;  background: #ff6f82; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box header"></div>
+    <div class="box left"></div>
+    <div class="box middle"></div>
+    <div class="box sidebar"></div>
+    <div class="box footer"></div>
+  </div>
+</body>
+</html>
+
